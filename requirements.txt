@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+joblib
+python-jose
+passlib
+streamlit
+matplotlib

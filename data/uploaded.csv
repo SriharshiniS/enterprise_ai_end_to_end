@@ -1,0 +1,11 @@
+date,product,category,sales,profit,region
+2024-01-01,Laptop,Electronics,50000,8000,North
+2024-01-02,Phone,Electronics,30000,5000,South
+2024-01-03,Tablet,Electronics,20000,3000,East
+2024-01-04,Chair,Furniture,10000,2000,West
+2024-01-05,Desk,Furniture,15000,2500,North
+2024-01-06,Monitor,Electronics,25000,4000,South
+2024-01-07,Sofa,Furniture,40000,7000,East
+2024-01-08,Keyboard,Accessories,5000,1000,West
+2024-01-09,Mouse,Accessories,3000,800,North
+2024-01-10,Printer,Electronics,18000,3500,South
